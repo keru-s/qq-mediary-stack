@@ -4,11 +4,13 @@
 
 把片名发给 QQ 机器人，片到家就会自动搜索资源并转存到夸克网盘。原片留在网盘，极空间 NAS 只需保存一个 `.strm` 播放链接。极影视识别后就能在线播放，剧集也能自动追更、补齐缺集。
 
-[![片到家宣传片封面，点击下载 60 秒演示](docs/media/pian-dao-jia.jpg)](https://raw.githubusercontent.com/keru-s/qq-mediary-stack/main/docs/media/pian-dao-jia.mp4)
+## 60 秒实机演示
 
-[下载 60 秒演示（MP4，23.4 MB）](https://raw.githubusercontent.com/keru-s/qq-mediary-stack/main/docs/media/pian-dao-jia.mp4) · [在 GitHub 查看文件](docs/media/pian-dao-jia.mp4)
+https://github.com/user-attachments/assets/c3ece044-92ac-456a-b86e-96e9d7492fd2
 
-这次用《星际穿越》做演示。QQ 机器人 moviePilot 发来入库通知后，可以在夸克网盘看到 16.4 GB 的原片。极影视里已有这部电影，新链接会列在同一部电影的「版本 2」下。片中已压缩等待时间。
+在 QQ 给 moviePilot 发「星际穿越」，夸克网盘就多了一份 16.4 GB 的电影文件。极影视里原本就有这部电影，所以新生成的播放链接出现在「版本 2」里。片中已压缩等待时间。
+
+[下载原画质视频（MP4，23.4 MB）](https://raw.githubusercontent.com/keru-s/qq-mediary-stack/main/docs/media/pian-dao-jia.mp4)
 
 ## 架构
 
