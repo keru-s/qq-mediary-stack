@@ -1,8 +1,14 @@
-# qq-mediary-stack
+# 片到家 · qq-mediary-stack
 
-在 QQ 里发一个片名，剩下的全自动：搜索资源 → 转存进夸克网盘 → 生成 STRM → 极影视刮削 → 在线播放。剧集自动追更，缺集自动补。
+**在 QQ 发个片名，回家打开极影视。**
 
-为**极空间 NAS + 夸克网盘 + 极影视**场景设计的一体化编排，不需要 PT 站、不需要 115 会员、资源不下载到本地（在线播放）。
+在 QQ 私聊里发个片名给机器人，片到家会自动搜索资源、转存到夸克网盘，再在极空间 NAS 上生成一个 `.strm` 播放链接。原片留在网盘里，打开极影视就能在线播放。剧集支持自动追更和补集。
+
+[![片到家宣传片封面，点击观看 60 秒演示](docs/media/pian-dao-jia.jpg)](https://raw.githubusercontent.com/keru-s/qq-mediary-stack/main/docs/media/pian-dao-jia.mp4)
+
+[▶ 观看 60 秒演示](https://raw.githubusercontent.com/keru-s/qq-mediary-stack/main/docs/media/pian-dao-jia.mp4) · [查看 MP4 文件](docs/media/pian-dao-jia.mp4)
+
+这次用《星际穿越》做演示。QQ 机器人 moviePilot 发来入库通知后，可以在夸克网盘看到 16.4 GB 的原片。极影视里已有这部电影，新链接会列在同一部电影的「版本 2」下。片中已压缩等待时间。
 
 ## 架构
 
@@ -36,6 +42,8 @@ strm-sync（本仓库）：定时/触发式扫描 ◀──┘
 | postgres / pansou | 上游镜像 | 数据库 / 资源搜索引擎 |
 
 ## 前置条件
+
+无需 PT 站账号或 115 会员。
 
 - 夸克网盘账号（建议 SVIP，88VIP 送的即可）
 - OpenAI 兼容 LLM key（DeepSeek 等，agent 搜片用，按量计费很便宜）
