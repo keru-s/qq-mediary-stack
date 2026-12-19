@@ -8,7 +8,7 @@
 
 https://github.com/user-attachments/assets/c3ece044-92ac-456a-b86e-96e9d7492fd2
 
-在 QQ 给 moviePilot 发「星际穿越」，夸克网盘就多了一份 16.4 GB 的电影文件。极影视里原本就有这部电影，所以新生成的播放链接出现在「版本 2」里。片中已压缩等待时间。
+在 QQ 发个片名，影片就会自动转存到夸克网盘，打开极空间的极影视就能看。
 
 [下载原画质视频（MP4，23.4 MB）](https://raw.githubusercontent.com/keru-s/qq-mediary-stack/main/docs/media/pian-dao-jia.mp4)
 
